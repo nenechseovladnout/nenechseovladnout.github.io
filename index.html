@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>nenechseovládnout</title>
+  <meta name="description" content="Praktické nástroje pro studenty: zvládání stresu, dechová cvičení a kontakty na krizovou pomoc.">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="stylesheet" href="css/styl.css">
+</head>
+<body>
+
+  <header class="hlavicka">
+    <a class="znacka" href="#">
+      <img src="images/logo.png" alt="" width="100" height="100">
+      <span>nenechseovládnout</span>
+    </a>
+    <nav aria-label="Hlavní navigace">
+      <a class="aktivni" href="#" aria-current="page">Domů</a>
+      <a href="#situace">Situace</a>
+      <a href="#dychani">Dýchání</a>
+      <a href="#hry">Hry</a>
+      <a href="#myty">Mýty</a>
+      <a href="#o-projektu">O projektu</a>
+      <a href="#pomoc">Kontakty</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="uvod">
+      <h1>Nenech se ovládnout stresem, měj vše pod kontrolou</h1>
+      <p>Škola, zkoušky a každodenní tlak mohou být až příliš náročné. Platforma „nenechseovládnout“ nabízí studentům praktické nástroje pro zvládání stresu, techniky řízeného dýchání a okamžitou podporu v krizových situacích.</p>
+    </section>
+
+    <section class="metody">
+      <h2>Metody, které ti mohou pomoci proti stresu</h2>
+      <p>Být studentem je náročné, ale na tento tlak nemusíš být sám ani sama. Objev jednoduché a snadno dostupné techniky, které ti pomohou znovu získat soustředění a vnitřní klid, kdykoli toho na tebe bude moc.</p>
+      <div class="trojice">
+        <article>
+          <h3>Dechová cvičení</h3>
+          <a class="tlacitko male" href="#dychani">Začít dýchat</a>
+        </article>
+        <article>
+          <h3>Kontaktní čísla a krizová linka</h3>
+          <a class="tlacitko male" href="#pomoc">Získat pomoc</a>
+        </article>
+        <article>
+          <h3>Hry proti stresu</h3>
+          <a class="tlacitko male" href="#hry">Zahrát si</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="sede" id="situace">
+      <div class="obsah">
+        <h2>Co teď řešíš?</h2>
+        <p class="perex">Klepni na situaci, která je ti blízká.</p>
+        <div class="zalozky" role="tablist" aria-label="Situace">
+          <button type="button" role="tab" id="zalozka-1" aria-controls="panel-1">Test</button>
+          <button type="button" role="tab" id="zalozka-2" aria-controls="panel-2">Tlak party</button>
+          <button type="button" role="tab" id="zalozka-3" aria-controls="panel-3">Sociální sítě</button>
+          <button type="button" role="tab" id="zalozka-4" aria-controls="panel-4">Doma</button>
+        </div>
+        <div class="trojice" role="tabpanel" id="panel-1" aria-labelledby="zalozka-1">
+          <div class="karta"><h3>Co se děje</h3><p>Srdce buší, ruce se potí a v hlavě je prázdno. Mozek bere test jako hrozbu. Neznamená to, že nic neumíš.<sup><a href="#zdroj-3" aria-label="zdroj 3">3</a></sup></p></div>
+          <div class="karta"><h3>Zkus hned</h3><ul><li>Dva nádechy nosem, dlouhý výdech pusou. Třikrát.</li><li>Začni otázkou, kterou umíš.</li></ul></div>
+          <div class="karta"><h3>Pomůže nadlouho</h3><ul><li>Zkoušej se doma na čas.</li><li>Spi 8 až 10 hodin, hlavně před testem.<sup><a href="#zdroj-7" aria-label="zdroj 7">7</a></sup></li></ul></div>
+        </div>
+        <div class="trojice" role="tabpanel" id="panel-2" aria-labelledby="zalozka-2">
+          <div class="karta"><h3>Co se děje</h3><p>Nechceš zůstat mimo, a tak kývneš na něco, co ti nesedí. Strach z hodnocení patří k nejsilnějším spouštěčům stresu.<sup><a href="#zdroj-6" aria-label="zdroj 6">6</a></sup></p></div>
+          <div class="karta"><h3>Zkus hned</h3><ul><li>Získej čas: „Dám ti vědět později.“</li><li>Odmítni krátce: „To není nic pro mě.“</li></ul></div>
+          <div class="karta"><h3>Pomůže nadlouho</h3><ul><li>Ujasni si, v čem neustoupíš.</li><li>Ponižování a vyhrožování je šikana. Řekni to dospělému nebo volej 116 111.</li></ul></div>
+        </div>
+        <div class="trojice" role="tabpanel" id="panel-3" aria-labelledby="zalozka-3">
+          <div class="karta"><h3>Co se děje</h3><p>Srovnáváš svůj běžný den s vybranými momenty ostatních. V tom se vyhrát nedá.</p></div>
+          <div class="karta"><h3>Zkus hned</h3><ul><li>Dej telefon na deset minut do jiné místnosti.</li><li>Ztlum účet, po kterém je ti hůř.</li></ul></div>
+          <div class="karta"><h3>Pomůže nadlouho</h3><ul><li>Vypni oznámení, která nepotřebuješ.</li><li>Nech telefon přes noc mimo postel.</li></ul></div>
+        </div>
+        <div class="trojice" role="tabpanel" id="panel-4" aria-labelledby="zalozka-4">
+          <div class="karta"><h3>Co se děje</h3><p>Rodiče se ptají na známky a ty slyšíš, že nestačíš. Možná se u vás o stresu nemluví. To, co cítíš, je ale skutečné.</p></div>
+          <div class="karta"><h3>Zkus hned</h3><ul><li>Odlož hádku: „Potřebuju půl hodiny, pak si promluvíme.“</li><li>Když to nejde říct, napiš to jako zprávu.</li></ul></div>
+          <div class="karta"><h3>Pomůže nadlouho</h3><ul><li>Domluvte se, kdy se o škole mluví a kdy ne.</li><li>Pokud se doma bojíš, volej 116 111.</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ruzove dychani" id="dychani">
+      <h2>Dechová cvičení</h2>
+      <p>Stres je jako zamotané klubko. S každým dlouhým výdechem se o kousek uvolní.</p>
+      <ol id="kroky">
+        <li><strong>Nádech</strong> nosem</li>
+        <li><strong>Ještě kousek</strong> taky nosem</li>
+        <li><strong>Výdech</strong> pomalu pusou</li>
+      </ol>
+      <svg viewBox="-200 -200 400 400" role="img" aria-label="Zamotané klubko, které se s každým výdechem rozmotává"><path id="klubko"/></svg>
+      <p id="faze" aria-live="polite">Minuta klidu jen pro tebe</p>
+      <div id="kola" aria-hidden="true"></div>
+      <button class="tlacitko svetle" id="dychat" type="button">Začít dýchat</button>
+      <p class="poznamka">Ve výzkumu lidé dýchali takhle 5 minut denně.<sup><a href="#zdroj-4" aria-label="zdroj 4">4</a></sup> Kdyby se ti točila hlava, dýchej zase normálně.</p>
+    </section>
+
+    <section id="hry">
+      <div class="obsah">
+        <h2>Hry proti stresu</h2>
+        <p class="perex">Stres nevyřeší, ale dají hlavě pauzu.</p>
+        <div class="dvojice">
+          <div class="karta seda">
+            <h3>Praskání bublinek</h3>
+            <p>Praskni všechny. Nic víc po tobě nikdo nechce.</p>
+            <div id="bublinky"></div>
+            <p id="bublinky-stav" aria-live="polite"></p>
+            <button class="tlacitko male" id="nove-bublinky" type="button">Nové bublinky</button>
+          </div>
+          <div class="karta seda">
+            <h3>Zpátky do teď</h3>
+            <p>Najdi to kolem sebe a za každou věc klepni na kolečko.</p>
+            <div id="smysly" aria-live="polite"></div>
+            <button class="tlacitko male" id="smysly-znovu" type="button">Od začátku</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ohlasy" id="mluv">
+      <div class="obsah">
+        <h2>Pod tlakem? Mluv o tom!</h2>
+        <p class="perex">První věta bývá nejtěžší. Půjč si jednu z těchhle a pošli ji.</p>
+        <div class="trojice">
+          <figure>
+            <blockquote>Můžu ti něco říct? Nepotřebuju radu, jen ať mě někdo vyslechne.</blockquote>
+            <figcaption>Kamarádovi</figcaption>
+            <button class="tlacitko male kopirovat" type="button">Kopírovat</button>
+          </figure>
+          <figure>
+            <blockquote>Poslední dobou je toho na mě moc. Můžeme si dnes večer v klidu promluvit?</blockquote>
+            <figcaption>Rodičům</figcaption>
+            <button class="tlacitko male kopirovat" type="button">Kopírovat</button>
+          </figure>
+          <figure>
+            <blockquote>Dobrý den, můžu si s vámi promluvit mimo hodinu? Kdy by se vám to hodilo?</blockquote>
+            <figcaption>Učiteli</figcaption>
+            <button class="tlacitko male kopirovat" type="button">Kopírovat</button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="vyzva" id="pomoc">
+      <h2>Kontaktní čísla a krizová linka</h2>
+      <p>Máš moc chránit svůj vnitřní klid. Kdykoli se obrať na naše ověřené kontakty pro krizové situace, pokud budeš potřebovat okamžitou pomoc či radu. Je to zdarma a nemusíš mít „dost velký“ problém.</p>
+      <div class="obsah trojice">
+        <div class="karta">
+          <h3>Linka bezpečí</h3>
+          <a class="cislo" href="tel:116111">116 111</a>
+          <p>Pro děti a studenty do 26 let. Nonstop.<br>Chat denně 9–13 a 15–19 h.<br><a href="mailto:pomoc@linkabezpeci.cz">pomoc@linkabezpeci.cz</a></p>
+          <a class="tlacitko male" href="https://www.linkabezpeci.cz/chat">Otevřít chat</a>
+        </div>
+        <div class="karta">
+          <h3>Linka první psychické pomoci</h3>
+          <a class="cislo" href="tel:116123">116 123</a>
+          <p>Pro dospělé v krizi. Anonymně.<br>Telefon nonstop.</p>
+          <a class="tlacitko male" href="https://www.linkapsychickepomoci.cz/">Otevřít web</a>
+        </div>
+        <div class="karta">
+          <h3>Jde o život</h3>
+          <a class="cislo" href="tel:112">112</a>
+          <p>Když je někdo v bezprostředním ohrožení, volej hned. Záchranka má číslo <a href="tel:155">155</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="myty">
+      <div class="obsah">
+        <h2>Pravda, nebo mýtus?</h2>
+        <p class="perex">Zkus, co víš o stresu. Odpovědi vycházejí z výzkumu.</p>
+        <div class="karta seda" id="kviz" aria-live="polite"></div>
+        <div class="cisla">
+          <p><strong>55 %</strong> patnáctiletých v zemích OECD má před testem velkou úzkost, i když jsou připravení<sup><a href="#zdroj-1" aria-label="zdroj 1">1</a></sup></p>
+          <p><strong>2022</strong> rok, kdy školáci v Česku cítili největší tlak školy od roku 1994<sup><a href="#zdroj-2" aria-label="zdroj 2">2</a></sup></p>
+          <p><strong>5 minut</strong> dýchání denně zlepšilo za měsíc náladu víc než meditace všímavosti<sup><a href="#zdroj-4" aria-label="zdroj 4">4</a></sup></p>
+          <p><strong>8–10 h</strong> spánku denně doporučují odborníci lidem od 13 do 18 let<sup><a href="#zdroj-7" aria-label="zdroj 7">7</a></sup></p>
+        </div>
+        <details id="zdroje">
+          <summary>Zobrazit všechny zdroje</summary>
+          <ol>
+            <li id="zdroj-1">OECD. <i>PISA 2015 Results (Volume III): Students’ Well-Being.</i> Paris: OECD Publishing, 2017. <a href="https://doi.org/10.1787/9789264273856-en">doi.org/10.1787/9789264273856-en</a></li>
+            <li id="zdroj-2">Sandora J, Baďura P, García-Moya I, et al. Trends in the perception of school climate in the Czech Republic: HBSC study 1994–2022. <i>Cent Eur J Public Health.</i> 2025;33(4):285–291. <a href="https://doi.org/10.21101/cejph.a8692">doi.org/10.21101/cejph.a8692</a></li>
+            <li id="zdroj-3">Arnsten AFT. Stress signalling pathways that impair prefrontal cortex structure and function. <i>Nat Rev Neurosci.</i> 2009;10(6):410–422. <a href="https://doi.org/10.1038/nrn2648">doi.org/10.1038/nrn2648</a></li>
+            <li id="zdroj-4">Balban MY, Neri E, Kogon MM, et al. Brief structured respiration practices enhance mood and reduce physiological arousal. <i>Cell Rep Med.</i> 2023;4(1):100895. <a href="https://doi.org/10.1016/j.xcrm.2022.100895">doi.org/10.1016/j.xcrm.2022.100895</a></li>
+            <li id="zdroj-5">Yeager DS, Bryan CJ, Gross JJ, et al. A synergistic mindsets intervention protects adolescents from stress. <i>Nature.</i> 2022;607(7919):512–520. <a href="https://doi.org/10.1038/s41586-022-04907-7">doi.org/10.1038/s41586-022-04907-7</a></li>
+            <li id="zdroj-6">Dickerson SS, Kemeny ME. Acute stressors and cortisol responses: a theoretical integration and synthesis of laboratory research. <i>Psychol Bull.</i> 2004;130(3):355–391. <a href="https://doi.org/10.1037/0033-2909.130.3.355">doi.org/10.1037/0033-2909.130.3.355</a></li>
+            <li id="zdroj-7">Paruthi S, Brooks LJ, D’Ambrosio C, et al. Recommended amount of sleep for pediatric populations. <i>J Clin Sleep Med.</i> 2016;12(6):785–786. <a href="https://doi.org/10.5664/jcsm.5866">doi.org/10.5664/jcsm.5866</a></li>
+            <li id="zdroj-8">Lieberman MD, Eisenberger NI, Crockett MJ, et al. Putting feelings into words: affect labeling disrupts amygdala activity in response to affective stimuli. <i>Psychol Sci.</i> 2007;18(5):421–428. <a href="https://doi.org/10.1111/j.1467-9280.2007.01916.x">doi.org/10.1111/j.1467-9280.2007.01916.x</a></li>
+            <li id="zdroj-9">Rueger SY, Malecki CK, Pyun Y, et al. A meta-analytic review of the association between perceived social support and depression in childhood and adolescence. <i>Psychol Bull.</i> 2016;142(10):1017–1067. <a href="https://doi.org/10.1037/bul0000058">doi.org/10.1037/bul0000058</a></li>
+            <li class="bez-cisla">Kontakty: <a href="https://www.linkabezpeci.cz/">linkabezpeci.cz</a>, <a href="https://www.linkapsychickepomoci.cz/">linkapsychickepomoci.cz</a>. Ověřeno 28. 12. 2026.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+
+    <section class="o-projektu" id="o-projektu">
+      <img src="images/o-projektu.jpg" alt="Kreslený portrét pěti studentů" width="1402" height="1122" loading="lazy">
+      <div class="o-projektu-text">
+        <h2>O našem projektu</h2>
+        <p>Projekt nenechseovládnout vznikl jako školní iniciativa s klíčovým posláním: vytvořit bezpečný prostor bez odsuzování pro adolescenty. Studium s sebou přináší značný studijní tlak i emocionální výzvy. Věříme, že každý student si zaslouží přístup k jednoduchým, vědecky podloženým technikám zvládání náročných situací a k přímým kontaktům na pomocné zdroje.</p>
+      </div>
+    </section>
+
+    <section class="studenti">
+      <div class="obsah">
+        <h2>Vytvořeno studenty, pro studenty</h2>
+        <p>Chápeme, jaké to je, když přijde zkouškové období nebo když se na tebe začnou kupit očekávání. Péče o vlastní duševní pohodu není žádný luxus – je to klíčová dovednost, kterou můžeš rozvíjet každý den.</p>
+        <img src="images/studenti.jpg" alt="Kresba skupiny lidí, kteří sedí v kruhu a povídají si" loading="lazy">
+      </div>
+    </section>
+
+    <section class="ohlasy" aria-label="Ohlasy studentů">
+      <div class="obsah trojice">
+        <figure>
+          <blockquote>Dechová cvičení mi pomohla zastavit záchvat paniky těsně před závěrečnou zkouškou. To, že jsem měla tyto nástroje po ruce v telefonu, bylo naprosto klíčové.</blockquote>
+          <figcaption>Tereza, 18 <small>(jméno změněno)</small></figcaption>
+        </figure>
+        <figure>
+          <blockquote>Je skvělé, že fungují stránky, kde máte bezplatný přístup k věcem pro zdolání vašeho stresu.</blockquote>
+          <figcaption>Matyáš, 17 <small>(jméno změněno)</small></figcaption>
+        </figure>
+        <figure>
+          <blockquote>Vědomí, že mám snadno dostupný odkaz na linku pomoci, mi dodává velký klid v situacích, kdy je toho na mě příliš a už to sama nezvládám.</blockquote>
+          <figcaption>Anna, 16 <small>(jméno změněno)</small></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="autori">
+      <div class="obsah">
+        <h2>Kdo web vytvořil</h2>
+        <p class="perex">Jsme studenti všeobecného ošetřovatelství na 3. lékařské fakultě Univerzity Karlovy v Praze.</p>
+        <ul class="autori">
+          <li>Eliška Klimešová <small>(návrh, tvorba a grafika webu)</small></li>
+          <li>Serhij Hanhur <small>(pomoc s webem, prezentace)</small></li>
+          <li>Hana Stříbrská <small>(informace, statistiky, zdroje a citace)</small></li>
+          <li>Karolína Pfafová <small>(cílová skupina a marketingový mix)</small></li>
+          <li>Nikola Jetmarová <small>(kontakty pomoci, pilotní test a evaluace)</small></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="paticka">
+    <p class="obsah">© 2026 nenechseovládnout<br>Školní projekt. Web nenahrazuje pomoc lékaře ani psychologa.</p>
+  </footer>
+
+  <script src="js/nastroje.js"></script>
+</body>
+</html>
